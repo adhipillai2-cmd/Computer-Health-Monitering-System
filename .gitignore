@@ -1,0 +1,11 @@
+# Ignore the database
+*.db
+system_monitor.db
+
+#ignore pycache
+__pycache__/
+*.py[cod]
+
+#ignore environment settings
+.env
+.vscode/
